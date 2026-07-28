@@ -6,15 +6,15 @@
 
 
 
-### Landing page institucional moderna para academia e fitness
+### Landing page institucional moderna para academia
 
 
 
 Uma aplicação web desenvolvida para apresentar uma academia,
 
-seus serviços e diferenciais, criando uma experiência digital moderna,
+seus serviços e diferenciais, criando uma experiência digital
 
-atrativa e responsiva para seus alunos.
+moderna, atrativa e responsiva para seus alunos.
 
 
 
@@ -40,15 +40,15 @@ https://demo-elite-fitness.vercel.app/
 
 
 
-O **Demo Elite Fitness** é uma landing page institucional desenvolvida para representar uma academia moderna, apresentando sua estrutura, serviços, benefícios e informações importantes para pessoas interessadas em iniciar uma rotina de exercícios.
+O **Demo Elite Fitness** é uma landing page institucional desenvolvida para representar uma academia moderna, apresentando seus serviços, benefícios e informações importantes para pessoas interessadas em iniciar ou melhorar sua rotina de treinos.
 
 
 
-O projeto foi criado simulando uma solução digital para um negócio real do segmento fitness, com foco em transmitir energia, motivação e profissionalismo através de uma interface moderna e intuitiva.
+O projeto foi criado simulando uma solução digital para um negócio real do segmento fitness, com foco em transmitir energia, motivação e profissionalismo através de uma interface visual moderna.
 
 
 
-A aplicação utiliza boas práticas de desenvolvimento Front-end, organização de componentes e responsividade, garantindo uma experiência consistente em diferentes dispositivos.
+A aplicação foi desenvolvida utilizando tecnologias fundamentais da Web, aplicando boas práticas de estruturação HTML, estilização CSS e interações utilizando JavaScript.
 
 
 
@@ -62,13 +62,13 @@ A aplicação utiliza boas práticas de desenvolvimento Front-end, organização
 
 - Criar uma presença digital profissional para uma academia;
 
-- Desenvolver uma interface moderna voltada para conversão de novos alunos;
+- Desenvolver uma interface moderna voltada para apresentação dos serviços;
 
-- Apresentar serviços, benefícios e diferenciais da empresa;
+- Apresentar diferenciais e benefícios da empresa;
 
 - Aplicar conceitos de UI/UX em uma solução comercial;
 
-- Desenvolver uma página próxima às necessidades reais do mercado.
+- Criar uma página responsiva próxima às necessidades reais do mercado.
 
 
 
@@ -86,15 +86,15 @@ A aplicação utiliza boas práticas de desenvolvimento Front-end, organização
 
 - ✅ Seção de benefícios da academia;
 
-- ✅ Área de informações e contato;
+- ✅ Destaque para diferenciais da marca;
 
-- ✅ Apresentação visual da estrutura;
+- ✅ Área de contato;
+
+- ✅ Navegação entre seções;
 
 - ✅ Layout responsivo para dispositivos móveis, tablets e desktops;
 
-- ✅ Interface moderna seguindo princípios de UI/UX;
-
-- ✅ Navegação otimizada entre seções.
+- ✅ Interações utilizando JavaScript.
 
 
 
@@ -110,7 +110,7 @@ A aplicação utiliza boas práticas de desenvolvimento Front-end, organização
 
 
 
-<img src="https://skillicons.dev/icons?i=react,typescript,vite,tailwind,git,github" />
+<img src="https://skillicons.dev/icons?i=html,css,javascript,git,github" />
 
 
 
@@ -122,13 +122,11 @@ A aplicação utiliza boas práticas de desenvolvimento Front-end, organização
 
 
 
-- **React** — Construção da interface utilizando componentes reutilizáveis;
+- **HTML5** — Estruturação semântica da página e organização dos conteúdos;
 
-- **TypeScript** — Utilizado para maior segurança e organização do código;
+- **CSS3** — Desenvolvimento do layout, identidade visual e responsividade;
 
-- **Vite** — Ferramenta moderna para desenvolvimento e otimização do projeto;
-
-- **Tailwind CSS** — Criação da interface responsiva e estilização dos componentes;
+- **JavaScript** — Implementação de interações e comportamentos dinâmicos;
 
 - **Git/GitHub** — Controle de versão e gerenciamento do projeto.
 
@@ -142,7 +140,27 @@ A aplicação utiliza boas práticas de desenvolvimento Front-end, organização
 
 
 
-A aplicação foi desenvolvida utilizando uma estrutura baseada em componentes, permitindo melhor organização do código, reutilização de elementos e facilidade para futuras alterações.
+A aplicação foi organizada utilizando uma estrutura simples e direta, separando os arquivos principais da página entre HTML, CSS e JavaScript.
+
+
+
+Exemplo:
+
+
+
+```
+projeto
+
+├── index.html
+
+├── style.css
+
+└── script.js
+```
+
+
+
+Essa organização facilita a manutenção do código, entendimento da estrutura e futuras personalizações do template.
 
 
 
@@ -154,7 +172,7 @@ A aplicação foi desenvolvida utilizando uma estrutura baseada em componentes, 
 
 
 
-Durante o desenvolvimento, alguns pontos importantes foram trabalhados:
+Durante o desenvolvimento, alguns desafios importantes foram trabalhados:
 
 
 
@@ -162,15 +180,29 @@ Durante o desenvolvimento, alguns pontos importantes foram trabalhados:
 
 
 
-Construir uma experiência adaptável para diferentes dispositivos, garantindo que imagens, textos e elementos visuais mantivessem boa distribuição em telas menores e maiores.
+Criar uma interface adaptável para diferentes tamanhos de tela, garantindo que conteúdos como imagens, textos e chamadas principais permanecessem bem distribuídos.
 
 
 
-### 🎨 Identidade visual fitness
+Foram considerados:
 
 
 
-Criar uma interface alinhada ao segmento de academia, transmitindo características como:
+- organização dos elementos;
+
+- adaptação dos tamanhos;
+
+- espaçamentos;
+
+- experiência em dispositivos móveis.
+
+
+
+### 🎨 Construção da identidade visual fitness
+
+
+
+Desenvolver uma interface alinhada ao segmento de academia, transmitindo características como:
 
 
 
@@ -186,11 +218,11 @@ Criar uma interface alinhada ao segmento de academia, transmitindo característi
 
 
 
-### 🧱 Componentização
+### ⚡ Interações com JavaScript
 
 
 
-Organizar a aplicação utilizando componentes independentes, evitando repetição de código e tornando o projeto mais escalável.
+Adicionar comportamentos dinâmicos utilizando JavaScript puro, melhorando a experiência de navegação e interação do usuário.
 
 
 
@@ -208,15 +240,15 @@ Com esse projeto foi possível aprimorar:
 
 - Desenvolvimento de landing pages comerciais;
 
-- Criação de interfaces para diferentes segmentos;
+- Estruturação semântica utilizando HTML5;
 
-- Organização de componentes React;
+- Criação de layouts responsivos com CSS3;
 
-- Construção de layouts responsivos;
+- Manipulação do DOM com JavaScript;
 
-- Desenvolvimento focado na experiência do usuário;
+- Organização de projetos Front-end;
 
-- Criação de soluções digitais para empresas.
+- Desenvolvimento de interfaces para diferentes segmentos.
 
 
 
@@ -232,17 +264,17 @@ Algumas melhorias que podem ser implementadas:
 
 
 
-- [ ] Sistema de planos e matrículas online;
+- [ ] Sistema de planos e matrículas;
 
 - [ ] Integração com WhatsApp;
 
-- [ ] Formulário para contato de novos alunos;
+- [ ] Formulário de contato funcional;
 
-- [ ] Área para depoimentos de clientes;
+- [ ] Área de depoimentos de alunos;
 
 - [ ] Integração com redes sociais;
 
-- [ ] Otimizações avançadas de SEO.
+- [ ] Melhorias avançadas de SEO.
 
 
 
@@ -274,23 +306,17 @@ cd demo-elite-fitness
 
 
 
-Execute os comandos via terminal dentro da pasta do projeto:
+Abra o arquivo:
 
 
 
-```bash
-npm install
-
-npm run dev
+```
+index.html
 ```
 
 
 
-Acesse no navegador:
-
-
-
-http://localhost:5173
+Ou utilize uma extensão como **Live Server** para executar o projeto localmente.
 
 
 
@@ -298,7 +324,7 @@ http://localhost:5173
 
 
 
-**👨‍💻 Autor**
+## 👨‍💻 Autor
 
 
 
